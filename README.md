@@ -11,7 +11,7 @@ First-year B.Tech Computer Science & Engineering (AI & Data Science) student at 
 
 ## Featured projects
 
-- **[Personal-Finance-Record](https://github.com/Anandk05/Personal-Finance-Record)**: Offline-first personal finance tracker for Windows desktop and Android (`v1.3.0`) built with React, TypeScript, Tailwind CSS, FastAPI, PyWebView, and Capacitor — featuring automatic backup & restore, filtered Excel/PDF exports with charts, bank CSV import with duplicate checks, and optional Supabase cloud sync.
+- **[Personal-Finance-Record](https://github.com/Anandk05/Personal-Finance-Record)**: Offline-first personal finance tracker for Windows desktop and Android (`v1.4.1`, Cobalt Steel UI) built with React, TypeScript, Tailwind CSS, FastAPI, PyWebView, and Capacitor — featuring automatic backup & restore, filtered Excel/PDF exports with charts, bank CSV import with duplicate checks, and optional Supabase cloud sync.
 - **[pygame-pixel-runner](https://github.com/Anandk05/pygame-pixel-runner)**: 2D endless runner game built with Python and `pygame-ce` (includes a standalone Windows `v1.0.0` release).
 
 ## Connect
